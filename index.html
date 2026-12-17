@@ -5,32 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Aditya Gotimukul | Portfolio</title>
   <style>
-    .hero-header {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-    }
-
-    .profile-pic {
-      width: 72px;
-      height: 72px;
-      border-radius: 50%;
-      object-fit: cover;
-    }
-
-    .hero-header h1 {
-      margin: 0;
-    }
-  </style>
-</head>
-<body>
-  <header class="hero-header">
-    <img src="profile.jpg.jpg" alt="Aditya Gotimukul" class="profile-pic" />
-    <h1>Aditya Gotimukul</h1>
-  </header>
-</body>
-</html>
-  <style>
     body {
       font-family: Arial, sans-serif;
       margin: 0;
@@ -42,11 +16,28 @@
     header {
       background: #142d4e;
       color: white;
-      padding: 80px 20px;
+      padding: 60px 20px;
+    }
+
+    .profile-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      margin-bottom: 12px;
+    }
+
+    .profile-pic {
+      width: 84px;
+      height: 84px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
     }
 
     h1 {
       font-size: 42px;
+      margin: 0;
     }
 
     section {
@@ -62,6 +53,7 @@
       border-radius: 12px;
       box-shadow: 0 4px 12px #00000015;
     }
+
     footer {
       background: #142d4e;
       color: white;
@@ -69,15 +61,31 @@
     }
   </style>
 </head>
-
 <body>
-
   <header>
-    <h1>Aditya Gotimukul</h1>
+    <div class="profile-row">
+      <img src="profile.jpg.jpg" alt="Aditya Gotimukul" class="profile-pic" />
+      <h1>Aditya Gotimukul</h1>
+    </div>
     <p>Mechanical Engineer | Automotive Engineering</p>
-    <p>Bachelor and Masters in Mechanical Engineering 
-    </p> Automotive and Aerospace Indusrty Experience </p>
+    <p>Bachelor and Masters in Mechanical Engineering</p>
+    <p>Automotive and Aerospace Industry Experience</p>
   </header>
+
+  <main>
+    <section>
+      <div class="card">
+        <h2>Overview</h2>
+        <p>Add your summary or sections here.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Aditya Gotimukul</p>
+  </footer>
+</body>
+</html>
 
   <section>
     <h2>About Me</h2>
