@@ -8,6 +8,7 @@
     <title>About Me | Aditya Gotimukul</title>
 
     <style>
+
         body {
             font-family: Arial, sans-serif;
             margin: 0;
@@ -16,12 +17,57 @@
             line-height: 1.7;
         }
 
+        /* HEADER */
+
         header {
             background-color: #142d4e;
             color: white;
             text-align: center;
-            padding: 50px 20px;
+            padding: 45px 20px;
         }
+
+        .profile-photo {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid white;
+            margin-bottom: 15px;
+        }
+
+        header h1 {
+            font-size: 36px;
+            margin: 10px 0;
+        }
+
+        header p {
+            text-align: center;
+            margin: 8px 0;
+        }
+
+        /* CONTACT INFORMATION */
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .contact-info a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        .contact-info a:hover {
+            color: #80c7ff;
+            text-decoration: underline;
+        }
+
+        /* NAVIGATION */
 
         nav {
             background-color: #203e63;
@@ -40,10 +86,12 @@
             color: #80c7ff;
         }
 
+        /* CONTENT */
+
         section {
             max-width: 850px;
             margin: 40px auto;
-            padding: 30px;
+            padding: 35px;
             background: white;
             border-radius: 12px;
             box-shadow: 0 4px 12px #00000015;
@@ -51,12 +99,18 @@
 
         h2 {
             color: #142d4e;
+            border-bottom: 2px solid #e5edf5;
+            padding-bottom: 10px;
+            margin-top: 35px;
         }
 
         p {
             text-align: justify;
             line-height: 1.8;
+            margin-bottom: 20px;
         }
+
+        /* FOOTER */
 
         footer {
             background-color: #142d4e;
@@ -67,9 +121,22 @@
 
         footer p {
             text-align: center;
+            margin: 0;
         }
 
+        /* MOBILE RESPONSIVENESS */
+
         @media (max-width: 600px) {
+
+            header h1 {
+                font-size: 28px;
+            }
+
+            .profile-photo {
+                width: 130px;
+                height: 130px;
+            }
+
             section {
                 margin: 20px 12px;
                 padding: 20px;
@@ -79,24 +146,69 @@
                 display: inline-block;
                 margin: 5px 10px;
             }
+
+            .contact-info {
+                flex-direction: column;
+                gap: 10px;
+            }
+
         }
+
     </style>
+
 </head>
 
 <body>
 
+    <!-- HEADER -->
+
     <header>
-        <h1>About Me</h1>
-        <p style="text-align: center;">
-            Aditya Gotimukul | Mechanical Engineer
+
+        <img src="profile.jpg.jpg"
+             alt="Profile photo of Aditya Gotimukul"
+             class="profile-photo">
+
+        <h1>Aditya Gotimukul</h1>
+
+        <p>
+            Mechanical Engineer | Applications Engineer
         </p>
+
+        <p>
+            Automotive Engineering | Data Science | AI | Automation
+        </p>
+
+        <!-- CONTACT INFORMATION -->
+
+        <div class="contact-info">
+
+            <a href="mailto:yourname@example.com">
+                ✉ yourname@example.com
+            </a>
+
+            <a href="tel:+11234567890">
+                ☎ +1 (123) 456-7890
+            </a>
+
+        </div>
+
     </header>
 
+
+    <!-- NAVIGATION -->
+
     <nav>
+
         <a href="index.html">Home</a>
+
         <a href="about.html">About Me</a>
+
         <a href="projects.html">Projects</a>
+
     </nav>
+
+
+    <!-- ABOUT ME CONTENT -->
 
     <section>
 
@@ -107,25 +219,26 @@
             a Mechanical Engineer with
             <strong>16 years of experience</strong>
             in automotive foundation brake development,
-            including roles as a Technical Platform Leader
-            and Lead Brake Design Engineer.
-            Prior to working in Automotive Industry, 
-            I was a precision crimping tools Design and Development Engineer,
-            cateering to Aerospace and Medical Industry. 
+            including roles as a
+            <strong>Technical Platform Leader</strong>
+            and
+            <strong>Lead Brake Design Engineer</strong>.
         </p>
 
         <p>
-            Throughout my automotive career, I have contributed to
-            the successful implementation of foundation
-            brake systems across multiple vehicle platforms
-            for major North American OEMs.
+            Throughout my career, I have contributed
+            to the successful implementation of
+            foundation brake systems across multiple
+            vehicle platforms for major North American OEMs.
         </p>
+
 
         <h2>Engineering & Technology</h2>
 
         <p>
             More recently, my focus has expanded toward
-            <strong>Machine Learning (ML)</strong> and
+            <strong>Machine Learning (ML)</strong>
+            and
             <strong>Artificial Intelligence (AI)</strong>,
             particularly developing predictive models
             aimed at reducing dynamometer testing
@@ -136,20 +249,24 @@
             Additionally, I have developed department-wide
             applications integrating
             <strong>Large Language Models (LLMs)</strong>
-            with <strong>Microsoft Power Platform</strong>
+            with
+            <strong>Microsoft Power Platform</strong>
             to streamline engineering workflows,
-            minimize human errors, and improve
-            laboratory activity tracking.
+            minimize human errors,
+            and improve laboratory activity tracking.
         </p>
+
 
         <h2>Professional Interests</h2>
 
         <p>
             My professional interests lie at the intersection
-            of mechanical engineering, data science,
+            of mechanical engineering,
+            data science,
             and AI-driven process automation,
-            with an emphasis on improving engineering
-            efficiency and accelerating product development.
+            with an emphasis on improving
+            engineering efficiency
+            and accelerating product development.
         </p>
 
         <p>
@@ -158,9 +275,17 @@
 
     </section>
 
+
+    <!-- FOOTER -->
+
     <footer>
-        <p>&copy; 2026 Aditya Gotimukul</p>
+
+        <p>
+            &copy; 2026 Aditya Gotimukul
+        </p>
+
     </footer>
 
 </body>
+
 </html>
