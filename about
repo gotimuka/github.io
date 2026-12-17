@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Me | Aditya Gotimukul</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f7fb;
+            color: #243247;
+            line-height: 1.7;
+        }
+
+        header {
+            background-color: #142d4e;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        nav {
+            background-color: #203e63;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #80c7ff;
+        }
+
+        section {
+            max-width: 850px;
+            margin: 40px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px #00000015;
+        }
+
+        h2 {
+            color: #142d4e;
+        }
+
+        p {
+            text-align: justify;
+            line-height: 1.8;
+        }
+
+        footer {
+            background-color: #142d4e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        footer p {
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            section {
+                margin: 20px 12px;
+                padding: 20px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>About Me</h1>
+        <p style="text-align: center;">
+            Aditya Gotimukul | Mechanical Engineer
+        </p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="projects.html">Projects</a>
+    </nav>
+
+    <section>
+
+        <h2>Professional Background</h2>
+
+        <p>
+            I am <strong>Aditya Gotimukul</strong>,
+            a Mechanical Engineer with
+            <strong>16 years of experience</strong>
+            in automotive foundation brake development,
+            including roles as a Technical Platform Leader
+            and Lead Brake Design Engineer.
+            Prior to working in Automotive Industry, 
+            I was a precision crimping tools Design and Development Engineer,
+            cateering to Aerospace and Medical Industry. 
+        </p>
+
+        <p>
+            Throughout my automotive career, I have contributed to
+            the successful implementation of foundation
+            brake systems across multiple vehicle platforms
+            for major North American OEMs.
+        </p>
+
+        <h2>Engineering & Technology</h2>
+
+        <p>
+            More recently, my focus has expanded toward
+            <strong>Machine Learning (ML)</strong> and
+            <strong>Artificial Intelligence (AI)</strong>,
+            particularly developing predictive models
+            aimed at reducing dynamometer testing
+            requirements in brake development.
+        </p>
+
+        <p>
+            Additionally, I have developed department-wide
+            applications integrating
+            <strong>Large Language Models (LLMs)</strong>
+            with <strong>Microsoft Power Platform</strong>
+            to streamline engineering workflows,
+            minimize human errors, and improve
+            laboratory activity tracking.
+        </p>
+
+        <h2>Professional Interests</h2>
+
+        <p>
+            My professional interests lie at the intersection
+            of mechanical engineering, data science,
+            and AI-driven process automation,
+            with an emphasis on improving engineering
+            efficiency and accelerating product development.
+        </p>
+
+        <p>
+            I look forward to connecting with you.
+        </p>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Aditya Gotimukul</p>
+    </footer>
+
+</body>
+</html>
